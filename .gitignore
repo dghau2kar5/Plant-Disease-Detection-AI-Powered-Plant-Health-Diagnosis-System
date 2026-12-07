@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+yolo_dataset/
+runs/
+yolov8n.pt
+*.zip
